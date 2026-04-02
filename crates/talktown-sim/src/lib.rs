@@ -1,2 +1,16 @@
-pub mod personality;
+pub mod artifact;
+pub mod belief;
+pub mod business;
+pub mod city;
+pub mod conversation;
+pub mod corpora;
+pub mod event;
 pub mod face;
+pub mod mind;
+pub mod occupation;
+pub mod personality;
+pub mod relationship;
+pub mod residence;
+pub mod routine;
+pub mod simulation;
+pub mod whereabouts;
