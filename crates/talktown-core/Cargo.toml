@@ -1,0 +1,13 @@
+[package]
+name = "talktown-core"
+version = "0.1.0"
+edition = "2021"
+description = "Core types, ECS world, config, and date handling for talktown-rs"
+
+[dependencies]
+slotmap = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+rand = { workspace = true }
+rand_chacha = { workspace = true }

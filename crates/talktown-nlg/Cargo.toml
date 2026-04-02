@@ -1,0 +1,11 @@
+[package]
+name = "talktown-nlg"
+version = "0.1.0"
+edition = "2021"
+description = "Natural language generation (Productionist) for talktown-rs"
+
+[dependencies]
+talktown-core = { path = "../talktown-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rand = { workspace = true }

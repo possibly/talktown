@@ -1,0 +1,12 @@
+[package]
+name = "talktown-sim"
+version = "0.1.0"
+edition = "2021"
+description = "Simulation systems for talktown-rs"
+
+[dependencies]
+talktown-core = { path = "../talktown-core" }
+rand = { workspace = true }
+rand_chacha = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

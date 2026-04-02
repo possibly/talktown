@@ -1,0 +1,11 @@
+[package]
+name = "talktown-nlu"
+version = "0.1.0"
+edition = "2021"
+description = "Natural language understanding (Impressionist) for talktown-rs"
+
+[dependencies]
+talktown-core = { path = "../talktown-core" }
+talktown-nlg = { path = "../talktown-nlg" }
+serde = { workspace = true }
+serde_json = { workspace = true }

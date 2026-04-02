@@ -1,0 +1,12 @@
+[package]
+name = "talktown-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI entry point for talktown-rs simulation"
+
+[dependencies]
+talktown-core = { path = "../talktown-core" }
+talktown-sim = { path = "../talktown-sim" }
+talktown-nlg = { path = "../talktown-nlg" }
+talktown-nlu = { path = "../talktown-nlu" }
+clap = { workspace = true }
